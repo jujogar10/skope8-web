@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planeación de producción · skope8</title>
+  <meta name="description" content="Cómo pasamos de 2–3 horas a 30 minutos para programar cinco líneas de producción.">
+  <link rel="icon" href="assets/img/logo/favicon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/planeacion.css">
+  <script src="assets/js/planeacion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="header-logo" href="index.html" aria-label="Skope8, inicio"><img src="assets/img/logo/logo-horizontal.png" alt="Skope8" width="2306" height="666"></a>
+      <a class="text-link" href="index.html#antes-despues">Volver a los casos</a>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="production-intro">
+      <div class="container">
+        <p class="label">Planeación de producción</p>
+        <h1 class="h1">De mover pedidos en Excel a comparar decisiones de producción</h1>
+        <div class="production-summary">
+          <h2>Qué hice</h2>
+          <p>Mapeé la programación de cinco líneas y convertí las reglas de producción y del negocio en un modelo en Python con OR-Tools. Construí el artefacto de Claude para ingresar las restricciones de cada semana y lideré las reuniones para coordinar la planeación con comercial y suministro.</p>
+        </div>
+        <p class="production-result"><strong>De 2–3 horas a 30 minutos</strong> para programar la semana.</p>
+        <a class="btn" href="#demostracion">Ver la animación</a>
+      </div>
+    </section>
+
+    <section class="production-demo" id="demostracion" aria-labelledby="demo-title">
+      <div class="container">
+        <h2 class="h2" id="demo-title">El mismo lunes, antes y ahora</h2>
+        <p>Escenario ficticio. Entra un pedido bajo fabricación por encargo con entrega el jueves. Al mismo tiempo, un cliente recurrente cambia su mezcla por una promoción.</p>
+        <div class="production-controls" role="group" aria-label="Etapas del ejemplo" hidden>
+          <button type="button" data-stage="0" aria-pressed="true">Antes · Excel</button>
+          <button type="button" data-stage="1" aria-pressed="false">Ahora · Plan y alertas</button>
+          <button type="button" data-stage="2" aria-pressed="false">Comparar el ajuste</button>
+        </div>
+        <div class="production-playback" hidden>
+          <button type="button" id="production-play">Pausar animación</button>
+        </div>
+        <div class="production-panel" id="production-panel" hidden>
+          <div id="stage-summary" aria-live="off" aria-atomic="true">
+            <h3 id="stage-title"></h3>
+            <p id="stage-text"></p>
+            <p id="stage-note" class="production-note"></p>
+          </div>
+          <div id="production-scene"></div>
+          <div id="production-tables"></div>
+          <button class="btn" type="button" id="stage-next"></button>
+        </div>
+        <noscript><p>Antes, el programador acomodaba los pedidos en Excel. Ahora, el solver entrega un plan con alertas. El equipo puede discutir alternativas con la IA, volver a correr el solver y comparar los compromisos que cambia cada alternativa.</p></noscript>
+      </div>
+    </section>
+
+    <div class="container production-contact">
+      <a class="text-link" href="contacto.html">Cuéntame un proceso</a>
+    </div>
+  </main>
+</body>
+</html>
