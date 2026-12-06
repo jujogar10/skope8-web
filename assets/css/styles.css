@@ -527,3 +527,23 @@ h1, h2, h3, h4 { font-family: var(--font-head); margin: 0; letter-spacing: -0.02
   .btn { white-space: normal; height: auto; min-height: 3.4em; padding-top: 0.8em; padding-bottom: 0.8em; }
   .btn-row .btn { width: 100%; justify-content: space-between; }
 }
+
+/* Portada y casos */
+.hero-bio {
+  margin: -1rem 0 2rem;
+  color: var(--slate);
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.case-grid .card { gap: 1rem; }
+.case-grid .card h3 { font-size: 1.25rem; }
+
+@media (max-width: 860px) {
+  .case-grid { grid-template-columns: 1fr; }
+}
